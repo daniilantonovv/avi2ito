@@ -1,0 +1,47 @@
+{
+  "source": "User-provided Kaggle console excerpt, partial run",
+  "rank_selection_day": -3,
+  "report_day": -2,
+  "weights_fast_dcn_cat": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "validation": {
+    "ndcg10": 0.1565930576296424,
+    "recall100": 0.4036195280563898,
+    "recall500": 0.5130590057254433,
+    "oracle10": 0.5348148802561238
+  },
+  "report": {
+    "baseline": {
+      "ndcg10": 0.11774945305756199,
+      "recall100": 0.36090422944894435,
+      "recall500": 0.4967525805460156,
+      "oracle10": 0.5174641299144839
+    },
+    "selected": {
+      "ndcg10": 0.1425080346329665,
+      "recall100": 0.38947128349769256,
+      "recall500": 0.4967525805460156,
+      "oracle10": 0.5174641299144839
+    },
+    "delta": 0.02475858157540452,
+    "ci95": [
+      0.01781316603696865,
+      0.032496486245242415
+    ]
+  },
+  "cat_seconds": 12.7,
+  "selection_seconds": 1.7,
+  "selection_elapsed_min": 4.0,
+  "torch_peak_gib": 50.02,
+  "free_ram_at_selection_gib": 121.6,
+  "scratch_free_at_selection_gib": 2430.6,
+  "first_progress": {
+    "elapsed_min": 5.0,
+    "scored": 10667,
+    "total": 57312,
+    "remaining_markets": 78
+  }
+}

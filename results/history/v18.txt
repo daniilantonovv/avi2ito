@@ -1,0 +1,25 @@
+TWIN selection 8 0.75 release weight 0.75
+Embedding alignment -1: cosine 0.811 → 0.981, n=19480
+
+          queries   NDCG10  Recall10    MRR10    Hit10  Retrieval_Recall100  \
+model                                                                         
+CatBoost     1454  0.14439   0.21141  0.14256  0.27510              0.44922   
+T09V2        1454  0.14059   0.20839  0.13967  0.27510              0.44922   
+TWIN         1454  0.15571   0.23044  0.15357  0.30193              0.44922   
+
+          Retrieval_Recall5000  Oracle100  Oracle5000  MeanPoolSize  \
+model                                                                 
+CatBoost               0.87339    0.47395     0.88129     4699.4436   
+T09V2                  0.87339    0.47395     0.88129     4699.4436   
+TWIN                   0.87339    0.47395     0.88129     4699.4436   
+
+          GapToOracle5000  
+model                      
+CatBoost          0.73690  
+T09V2             0.74070  
+TWIN              0.72558  
+      model  baseline    delta  lower95  upper95
+0      TWIN  CatBoost  0.01132  0.00468  0.01830
+1  CatBoost     T09V2  0.00380 -0.00163  0.00933
+2      TWIN     T09V2  0.01512  0.00812  0.02221
+Артефакты /kaggle/working/avito-t09v2-twin-listwise минут 68.2

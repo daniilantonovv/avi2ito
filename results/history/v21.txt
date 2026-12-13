@@ -1,0 +1,52 @@
+Selected on -2 mixed_with_v19 V21_seed3 V19                       0.160617
+CatBoost_full             0.158824
+CatBoost_rerank           0.160903
+V21_seed1                 0.161119
+V21_seed2                 0.161687
+V21_seed3                 0.163686
+trees_neural_0.0_0.0      0.162572
+trees_neural_0.25_0.25    0.166265
+trees_neural_0.5_0.5      0.163244
+trees_neural_0.75_0.25    0.161565
+trees_neural_0.3_0.5      0.164399
+mixed_with_v19            0.166704
+dtype: float64
+Day -1; identical queries 1454
+V19                   0.144081
+CatBoost_pool         0.141660
+CatBoost_full         0.151217
+CatBoost_rerank       0.152317
+V21                   0.155236
+deployment            0.157646
+oracle_original320    0.562401
+oracle_slate          0.595636
+oracle_pool           0.861894
+recall100             0.410456
+recall5000            0.853819
+dtype: float64
+deployment vs V19 delta 0.013564780486026535 95% CI [0.00820846 0.01870337]
+deployment vs CatBoost_full delta 0.0064286410863556975 95% CI [0.00132305 0.01146913]
+deployment vs CatBoost_rerank delta 0.0053284150109428495 95% CI [0.00210939 0.00857878]
+Shared historical requests 1446 / 1454 previous 1447
+deployment                 0.157826
+V21                        0.155404
+CatBoost_full              0.151362
+CatBoost_rerank            0.152468
+previous_deployment        0.156734
+previous_V20               0.155296
+previous_V19               0.153231
+previous_CatBoost_pool     0.144207
+previous_CatBoost_slate    0.142665
+dtype: float64
+deployment vs previous_deployment delta 0.001092294026021086 95% CI [-0.00298457  0.00532084]
+Validated 31038 rows {'neural_rows': 31038, 'previous_csv_rows': 0, 'fallback_rows': 0, 'final_policy_rows': 31038, 'v19_reserve_rows': 0, 'minutes': 162.75} bytes 4154315
+
+metrics_keys = ['pool_size','targets','recall100','recall_pool','oracle100','oracle_pool']
+ty=padded(y[rest],10),ti=padded(ids[rest],10,-1),recall=d['retrieval'][j,3],oracle_pool=d['retrieval'][j,5],
+first=padded(y[:10],10),r100=d['retrieval'][j,2])
+choices['mixed_with_v19']=[.15,.20,.25]+[.4/count]*count
+
+Previous Output: /kaggle/input/notebooks/ventihi/avito-i2i
+{'seed': 101, 'recipe': 'top10', 'epoch': 1, 'steps': 2081, 'loss': 3.974850654602051, 'ndcg': 0.15899543993619306, 'alpha': 1.0}
+{'seed': 132, 'recipe': 'contact_ce', 'epoch': 1, 'steps': 2081, 'loss': 4.759838104248047, 'ndcg': 0.16168687859305786, 'alpha': 1.0}
+{'seed': 163, 'recipe': 'top10', 'epoch': 1, 'steps': 2081, 'loss': 3.9787778854370117, 'ndcg': 0.16089699918996822, 'alpha': 1.0}
